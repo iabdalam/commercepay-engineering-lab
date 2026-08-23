@@ -11,8 +11,11 @@
 	<groupId>cl.isaaclab</groupId>
 	<artifactId>commercepay</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>CommercePay Engineering Lab</name>
+	<description>
+		Senior Backend Engineering Lab focused on distributed systems,
+		payments, cloud, observability and DevOps practices.
+	</description>
 	<url/>
 	<licenses>
 		<license/>
