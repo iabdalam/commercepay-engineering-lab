@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: commercepay-postgres
+    environment:
+      POSTGRES_DB: commercepay
+      POSTGRES_USER: commercepay
+      POSTGRES_PASSWORD: commercepay
+    ports:
+      - "5432:5432"
+    volumes:
+      - commercepay_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U commercepay -d commercepay"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  commercepay_postgres_data:
